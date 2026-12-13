@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import os
 
 import torch
 from isaaclab.utils.math import (
@@ -42,13 +43,17 @@ _IK_DLS_LAMBDA = 0.01
 _HOVER_Z_OFFSET = 0.15
 _GRASP_Z_OFFSET = 0.08
 _LIFT_Z_OFFSET = 0.25
-_RELEASE_Z_OFFSET = 0.09
+# Round 3: was 0.09, which pressed the hand ~8 cm into the stacked cups; on release the hand lurched and knocked the cup off.
+# Hand sits ~0.08 above the blue cup root when grasping, and a stacked blue cup root is ~0.092 above the pink root.
+_RELEASE_Z_OFFSET = 0.172
 _GRIPPER_DOWN_ROLL_W = math.pi
 _GRIPPER_DOWN_PITCH_W = 0.0
 _GRIPPER_DOWN_YAW_OFFSET_RANGE = (-0.15, 0.15)
 
-_SUCCESS_X_RANGE = (-0.05, 0.05)
-_SUCCESS_Y_RANGE = (-0.05, 0.05)
+# Round 3: match the eval success term (xy within 2 cm, blue cup 8-10 cm above pink cup).
+_SUCCESS_X_RANGE = (-0.02, 0.02)
+_SUCCESS_Y_RANGE = (-0.02, 0.02)
+_SUCCESS_Z_RANGE = (0.08, 0.10)
 
 _FRANKA_REST_JOINT_POS = {
     "panda_joint1": 0.0,
@@ -108,7 +113,7 @@ class CupStackingStateMachine(StateMachineBase):
     returning actions.
     """
 
-    MAX_STEPS: int = 720
+    MAX_STEPS: int = 880
 
     def __init__(self) -> None:
         self._step_count: int = 0
@@ -130,12 +135,13 @@ class CupStackingStateMachine(StateMachineBase):
         self._event: int = 0
         self._events_dt = [
             160,  # Phase 0: Move above the blue cup
-            80,  # Phase 1: Approach down to the blue cup
+            160,  # Phase 1: Approach down to the blue cup (round 3: was 80; far cups need longer to descend)
             20,  # Phase 2: Close gripper to grasp
             100,  # Phase 3: Lift blue cup upward
-            120,  # Phase 4: Move blue cup above the pink cup
-            40,  # Phase 5: Lower/place and release
-            80,  # Phase 6: Move up and away
+            180,  # Phase 4: Move blue cup above the pink cup (round 3: was 120; far moves arrived late)
+            40,  # Phase 5: Lower/place
+            40,  # Phase 6: Open gripper in place (round 3: new; opening while lifting knocked the cup off)
+            80,  # Phase 7: Move up and away
         ]
 
     # ------------------------------------------------------------------
@@ -186,6 +192,9 @@ class CupStackingStateMachine(StateMachineBase):
         done = torch.logical_and(done, blue_cup_pos[:, 0] > pink_cup_pos[:, 0] + _SUCCESS_X_RANGE[0])
         done = torch.logical_and(done, blue_cup_pos[:, 1] < pink_cup_pos[:, 1] + _SUCCESS_Y_RANGE[1])
         done = torch.logical_and(done, blue_cup_pos[:, 1] > pink_cup_pos[:, 1] + _SUCCESS_Y_RANGE[0])
+        dz = blue_cup_pos[:, 2] - pink_cup_pos[:, 2]
+        done = torch.logical_and(done, dz >= _SUCCESS_Z_RANGE[0])
+        done = torch.logical_and(done, dz <= _SUCCESS_Z_RANGE[1])
         return done
 
     def check_success(self, env) -> bool:
@@ -223,9 +232,23 @@ class CupStackingStateMachine(StateMachineBase):
             target_pos_w, gripper_cmd = self._phase_move_above_pink(pink_cup_pos_w, num_envs, device)
         elif self._event == 5:
             target_pos_w, gripper_cmd = self._phase_lower_to_release(pink_cup_pos_w, num_envs, device)
+        elif self._event == 6:
+            target_pos_w, _ = self._phase_lower_to_release(pink_cup_pos_w, num_envs, device)
+            gripper_cmd = _constant_gripper(num_envs, device, _GRIPPER_OPEN)
         else:
             target_pos_w, gripper_cmd = self._phase_lift_away(pink_cup_pos_w, num_envs, device)
 
+        if os.environ.get("SM_DEBUG") and step == self._events_dt[self._event] - 1:
+            org = env.scene.env_origins
+            ee = self._ee_pos_w(robot) - org
+            err = torch.linalg.norm(target_pos_w - self._ee_pos_w(robot), dim=-1)
+            fw = robot.data.joint_pos[:, -2:].sum(-1)
+            b = blue_cup_pos_w - org
+            pk = pink_cup_pos_w - org
+            for i in range(num_envs):
+                r = lambda t: [round(v, 3) for v in t[i].tolist()]
+                print(f"[SMDBG] env{i} phase{self._event} ee={r(ee)} err={float(err[i]):.3f} "
+                      f"blue={r(b)} pink={r(pk)} grip={float(fw[i]):.4f}", flush=True)
         return self._joint_position_franka_action(env, target_pos_w, target_quat_w, gripper_cmd)
 
     def _phase_move_above_target(self, blue_cup_pos_w, num_envs, device):
