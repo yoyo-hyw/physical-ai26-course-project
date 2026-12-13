@@ -1,0 +1,2588 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose> a cp:Comparison ;
+    cp:hasFinding <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/finding/0>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/finding/1>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/finding/2> ;
+    cp:hasPlacement <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/0/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/0/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/1/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/1/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/10/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/10/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/11/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/11/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/12/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/12/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/13/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/13/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/14/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/14/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/15/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/15/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/16/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/16/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/17/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/17/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/18/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/18/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/19/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/19/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/2/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/2/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/20/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/20/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/21/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/21/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/22/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/22/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/23/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/23/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/24/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/24/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/25/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/25/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/26/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/26/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/27/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/27/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/28/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/28/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/29/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/29/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/3/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/3/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/30/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/30/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/31/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/31/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/32/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/32/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/33/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/33/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/34/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/34/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/35/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/35/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/36/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/36/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/37/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/37/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/38/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/38/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/39/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/39/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/4/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/4/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/40/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/40/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/41/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/41/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/42/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/42/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/43/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/43/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/44/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/44/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/45/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/45/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/46/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/46/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/47/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/47/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/48/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/48/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/49/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/49/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/5/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/5/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/6/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/6/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/7/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/7/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/8/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/8/pink_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/9/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/9/pink_cup> ;
+    cp:inDistributionRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9> ;
+    cp:ofRollout <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807> ;
+    cp:ofSpec <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose> ;
+    cp:runsInDistribution "45"^^xsd:nonNegativeInteger ;
+    cp:verifiedAt "2026-12-13T06:46:16+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807> a cp:Rollout ;
+    cp:checkpoint "outputs/train/diffusion_cup_v2/checkpoints/last/pretrained_model" ;
+    cp:evalFile "eval/cup_stacking_eval.py" ;
+    cp:evalSha256 "5e9afa822474f600885af7c8a79fa6d0b5988bf34450e8aca6e582d06f6b83cf" ;
+    cp:hasDataset <http://taica.course/cp/data/cup_stacking_v2> ;
+    cp:hasRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9> ;
+    cp:ingestedAt "2026-12-13T06:46:15+00:00"^^xsd:dateTime ;
+    cp:name "20261213-055807" ;
+    cp:seed 42 ;
+    cp:sourcePath "/home/glows/physical-ai26-course-project/outputs/rollout/20261213-055807.jsonl" ;
+    cp:sourceSha256 "30b817d436096e9a858835e84b035aec509f7b3445d851de3e45cbcd27a1d755" ;
+    cp:successEpisodes "26"^^xsd:nonNegativeInteger ;
+    cp:task "Public-CupStacking-Eval-v0" ;
+    cp:totalEpisodes "50"^^xsd:nonNegativeInteger ;
+    cp:trainedOnRepo "YoyoWu/cup_stacking_v2" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/finding/0> a cp:Finding ;
+    cp:focus "blue_cup/cell/(0, 2)" ;
+    cp:message "'blue_cup': 1 of 9 sampled cell(s) are not covered by the dataset (5 run(s), 5 failed)" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/finding/1> a cp:Finding ;
+    cp:message "Record more episodes here (3 more at least; cells with failed rollout runs first):" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/finding/2> a cp:Finding ;
+    cp:message "blue_cup cell (i=0, j=2) x=[8.800, 8.867] y=[6.513, 6.580] centre (8.833, 6.547): has 0, needs 3 more; 5 rollout run(s) started here, 5 failed" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/0/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/0/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/1/blue_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/1/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/10/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/10/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/11/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/11/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/12/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/12/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/13/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/13/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/14/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/14/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/15/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/15/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/16/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/16/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/17/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/17/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/18/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/18/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/19/blue_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/19/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/2/blue_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/2/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/20/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/20/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/21/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/21/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/22/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/22/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/23/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/23/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/24/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/24/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/25/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/25/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/26/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/26/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/27/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/27/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/28/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/28/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/29/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/29/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/3/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/3/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/30/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/30/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/31/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/31/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/32/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/32/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/33/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/33/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/34/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/34/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/35/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/35/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/36/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/36/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/37/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/37/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/38/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/38/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/39/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/39/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/4/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/4/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/40/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/40/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/41/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/41/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/42/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/42/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/43/blue_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/43/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/44/blue_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/44/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/45/blue_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/45/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/46/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/46/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/47/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/47/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/48/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/48/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/49/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/49/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/5/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/6> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/5/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/6/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/6/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/7/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/7/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/8/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/8/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/9/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/comparison/object_pose/placement/9/pink_cup> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_stacking_v2/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9> .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5036.526855 ;
+    cp:lightIntensity 4989.145508 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.922592 ;
+    cp:positionY 6.382012 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.197544 ;
+    cp:positionY 6.40578 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4202.783691 ;
+    cp:lightIntensity 2869.344238 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.947248 ;
+    cp:positionY 6.461196 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.192942 ;
+    cp:positionY 6.559583 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4416.069336 ;
+    cp:lightIntensity 2939.08667 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.866867 ;
+    cp:positionY 6.427363 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.171727 ;
+    cp:positionY 6.434281 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4075.026611 ;
+    cp:lightIntensity 5759.82959 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.853824 ;
+    cp:positionY 6.40566 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.03994 ;
+    cp:positionY 6.420034 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3317.559814 ;
+    cp:lightIntensity 7860.088867 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.870262 ;
+    cp:positionY 6.490608 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.039595 ;
+    cp:positionY 6.427301 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6169.858887 ;
+    cp:lightIntensity 7831.490723 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.87602 ;
+    cp:positionY 6.498505 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.186323 ;
+    cp:positionY 6.500525 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6162.936035 ;
+    cp:lightIntensity 3501.235352 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.904032 ;
+    cp:positionY 6.45611 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.197158 ;
+    cp:positionY 6.408118 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6089.215332 ;
+    cp:lightIntensity 3306.939941 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.928545 ;
+    cp:positionY 6.487981 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.134424 ;
+    cp:positionY 6.407359 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4034.571533 ;
+    cp:lightIntensity 3796.727051 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.862501 ;
+    cp:positionY 6.492137 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.143864 ;
+    cp:positionY 6.513054 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5099.667969 ;
+    cp:lightIntensity 6120.196289 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.828087 ;
+    cp:positionY 6.540593 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.036715 ;
+    cp:positionY 6.422927 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3179.767822 ;
+    cp:lightIntensity 6277.515625 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.932271 ;
+    cp:positionY 6.388558 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.147184 ;
+    cp:positionY 6.477749 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5632.138672 ;
+    cp:lightIntensity 3718.009521 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.960036 ;
+    cp:positionY 6.559511 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.172255 ;
+    cp:positionY 6.509315 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5530.050781 ;
+    cp:lightIntensity 5292.443848 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.965982 ;
+    cp:positionY 6.386837 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.117644 ;
+    cp:positionY 6.431107 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4267.40918 ;
+    cp:lightIntensity 6462.08252 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.929504 ;
+    cp:positionY 6.381232 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.120974 ;
+    cp:positionY 6.513408 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6307.358887 ;
+    cp:lightIntensity 5097.164062 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.916643 ;
+    cp:positionY 6.509837 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.057367 ;
+    cp:positionY 6.421296 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5709.115234 ;
+    cp:lightIntensity 2647.196777 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.871605 ;
+    cp:positionY 6.573563 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.044127 ;
+    cp:positionY 6.425388 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6209.043457 ;
+    cp:lightIntensity 4884.296875 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.885047 ;
+    cp:positionY 6.40835 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.058445 ;
+    cp:positionY 6.387266 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4426.441895 ;
+    cp:lightIntensity 3959.452148 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.907566 ;
+    cp:positionY 6.467391 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.046141 ;
+    cp:positionY 6.570123 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4398.053711 ;
+    cp:lightIntensity 7678.473145 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.861002 ;
+    cp:positionY 6.449299 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.004297 ;
+    cp:positionY 6.567615 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5380.152832 ;
+    cp:lightIntensity 7066.653809 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.903664 ;
+    cp:positionY 6.407534 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.066019 ;
+    cp:positionY 6.488772 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3634.973877 ;
+    cp:lightIntensity 7667.342285 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.879875 ;
+    cp:positionY 6.398241 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.143559 ;
+    cp:positionY 6.532848 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4083.026855 ;
+    cp:lightIntensity 6936.44873 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.872625 ;
+    cp:positionY 6.530693 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.064045 ;
+    cp:positionY 6.391059 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6147.102051 ;
+    cp:lightIntensity 2887.348633 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.810667 ;
+    cp:positionY 6.532674 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.186745 ;
+    cp:positionY 6.549703 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4900.201172 ;
+    cp:lightIntensity 7978.17334 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.902767 ;
+    cp:positionY 6.421364 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.197607 ;
+    cp:positionY 6.505778 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5168.356934 ;
+    cp:lightIntensity 7982.686035 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.83389 ;
+    cp:positionY 6.528578 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.083739 ;
+    cp:positionY 6.545524 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3238.629883 ;
+    cp:lightIntensity 5813.488281 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.86832 ;
+    cp:positionY 6.448264 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.058166 ;
+    cp:positionY 6.416728 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5703.276855 ;
+    cp:lightIntensity 6264.095215 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.803812 ;
+    cp:positionY 6.475732 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.155357 ;
+    cp:positionY 6.483974 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4055.449219 ;
+    cp:lightIntensity 6840.847656 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.898373 ;
+    cp:positionY 6.399341 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.00539 ;
+    cp:positionY 6.53459 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3296.590332 ;
+    cp:lightIntensity 7626.013672 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.892128 ;
+    cp:positionY 6.554288 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.190891 ;
+    cp:positionY 6.42397 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6166.521973 ;
+    cp:lightIntensity 5575.050781 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.866335 ;
+    cp:positionY 6.447908 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.19014 ;
+    cp:positionY 6.489606 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3265.976318 ;
+    cp:lightIntensity 3307.944092 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.910591 ;
+    cp:positionY 6.529355 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.102364 ;
+    cp:positionY 6.39057 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4971.294922 ;
+    cp:lightIntensity 3147.057129 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.891541 ;
+    cp:positionY 6.553497 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.144438 ;
+    cp:positionY 6.389422 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4753.835938 ;
+    cp:lightIntensity 6475.088867 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.862072 ;
+    cp:positionY 6.57045 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.020325 ;
+    cp:positionY 6.559488 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6156.896484 ;
+    cp:lightIntensity 3887.497803 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.933173 ;
+    cp:positionY 6.410198 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.043554 ;
+    cp:positionY 6.389139 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5983.803711 ;
+    cp:lightIntensity 7875.552734 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.885189 ;
+    cp:positionY 6.478146 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.046757 ;
+    cp:positionY 6.44492 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4507.137695 ;
+    cp:lightIntensity 6584.409668 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.92975 ;
+    cp:positionY 6.538793 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.106628 ;
+    cp:positionY 6.417565 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5563.194824 ;
+    cp:lightIntensity 7660.282227 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.817297 ;
+    cp:positionY 6.451802 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.068865 ;
+    cp:positionY 6.57227 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3762.466797 ;
+    cp:lightIntensity 6782.899902 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.813858 ;
+    cp:positionY 6.424342 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.075045 ;
+    cp:positionY 6.399278 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5142.43457 ;
+    cp:lightIntensity 6257.001465 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.966921 ;
+    cp:positionY 6.558892 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.139464 ;
+    cp:positionY 6.515827 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4579.836914 ;
+    cp:lightIntensity 3539.717041 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.948465 ;
+    cp:positionY 6.455615 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.121288 ;
+    cp:positionY 6.481447 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5038.868652 ;
+    cp:lightIntensity 3450.271729 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.940826 ;
+    cp:positionY 6.416929 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.199711 ;
+    cp:positionY 6.4191 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4231.944824 ;
+    cp:lightIntensity 2972.541016 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.908558 ;
+    cp:positionY 6.392412 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.014566 ;
+    cp:positionY 6.442737 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3766.853027 ;
+    cp:lightIntensity 3111.221436 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.836308 ;
+    cp:positionY 6.450108 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.194291 ;
+    cp:positionY 6.541708 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6392.428711 ;
+    cp:lightIntensity 5436.945312 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.840431 ;
+    cp:positionY 6.497743 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.046915 ;
+    cp:positionY 6.406385 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5290.835938 ;
+    cp:lightIntensity 3538.626953 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.871002 ;
+    cp:positionY 6.539728 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.167007 ;
+    cp:positionY 6.431453 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5110.724609 ;
+    cp:lightIntensity 7485.221191 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.814932 ;
+    cp:positionY 6.562871 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.172922 ;
+    cp:positionY 6.569295 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3604.678467 ;
+    cp:lightIntensity 6351.958496 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.877836 ;
+    cp:positionY 6.424304 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.078759 ;
+    cp:positionY 6.462018 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5432.500488 ;
+    cp:lightIntensity 3110.382812 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.864321 ;
+    cp:positionY 6.415143 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.185211 ;
+    cp:positionY 6.419646 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3989.54541 ;
+    cp:lightIntensity 7641.291992 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.92013 ;
+    cp:positionY 6.480052 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.116148 ;
+    cp:positionY 6.541167 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4805.097168 ;
+    cp:lightIntensity 3499.499023 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.865158 ;
+    cp:positionY 6.456615 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.143749 ;
+    cp:positionY 6.412792 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/17/object/pink_cup> ;
+    cp:index "17"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/29/object/pink_cup> ;
+    cp:index "29"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/30/object/pink_cup> ;
+    cp:index "30"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/38/object/pink_cup> ;
+    cp:index "38"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/5/object/pink_cup> ;
+    cp:index "5"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/0/object/pink_cup> ;
+    cp:index "0"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/1/object/pink_cup> ;
+    cp:index "1"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/10/object/pink_cup> ;
+    cp:index "10"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/11/object/pink_cup> ;
+    cp:index "11"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/12/object/pink_cup> ;
+    cp:index "12"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/13/object/pink_cup> ;
+    cp:index "13"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/14/object/pink_cup> ;
+    cp:index "14"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/15/object/pink_cup> ;
+    cp:index "15"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/16/object/pink_cup> ;
+    cp:index "16"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/18/object/pink_cup> ;
+    cp:index "18"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/19/object/pink_cup> ;
+    cp:index "19"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/2/object/pink_cup> ;
+    cp:index "2"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/20/object/pink_cup> ;
+    cp:index "20"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/21/object/pink_cup> ;
+    cp:index "21"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/22/object/pink_cup> ;
+    cp:index "22"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/23/object/pink_cup> ;
+    cp:index "23"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/24/object/pink_cup> ;
+    cp:index "24"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/25/object/pink_cup> ;
+    cp:index "25"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/26/object/pink_cup> ;
+    cp:index "26"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/27/object/pink_cup> ;
+    cp:index "27"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/28/object/pink_cup> ;
+    cp:index "28"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/3/object/pink_cup> ;
+    cp:index "3"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/31/object/pink_cup> ;
+    cp:index "31"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/32/object/pink_cup> ;
+    cp:index "32"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/33/object/pink_cup> ;
+    cp:index "33"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/34/object/pink_cup> ;
+    cp:index "34"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/35/object/pink_cup> ;
+    cp:index "35"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/36/object/pink_cup> ;
+    cp:index "36"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/37/object/pink_cup> ;
+    cp:index "37"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/39/object/pink_cup> ;
+    cp:index "39"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/4/object/pink_cup> ;
+    cp:index "4"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/40/object/pink_cup> ;
+    cp:index "40"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/41/object/pink_cup> ;
+    cp:index "41"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/42/object/pink_cup> ;
+    cp:index "42"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/43/object/pink_cup> ;
+    cp:index "43"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/44/object/pink_cup> ;
+    cp:index "44"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/45/object/pink_cup> ;
+    cp:index "45"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/46/object/pink_cup> ;
+    cp:index "46"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/47/object/pink_cup> ;
+    cp:index "47"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/48/object/pink_cup> ;
+    cp:index "48"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/49/object/pink_cup> ;
+    cp:index "49"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/6/object/pink_cup> ;
+    cp:index "6"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/7/object/pink_cup> ;
+    cp:index "7"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/8/object/pink_cup> ;
+    cp:index "8"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+
+<http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/blue_cup>,
+        <http://taica.course/cp/data/cup_stacking_v2/rollout/20261213-055807/run/9/object/pink_cup> ;
+    cp:index "9"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
