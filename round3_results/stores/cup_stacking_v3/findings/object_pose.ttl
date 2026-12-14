@@ -1,0 +1,1151 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/0> cp:episodeCount "24"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/1> cp:episodeCount "34"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/2> cp:episodeCount "21"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/3> cp:episodeCount "27"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/4> cp:episodeCount "18"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/5> cp:episodeCount "20"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/6> cp:episodeCount "25"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/7> cp:episodeCount "24"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/blue_cup_grid/cell/8> cp:episodeCount "19"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/0> cp:episodeCount "33"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/1> cp:episodeCount "22"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/2> cp:episodeCount "22"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/3> cp:episodeCount "20"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/4> cp:episodeCount "22"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/5> cp:episodeCount "24"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/6> cp:episodeCount "14"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/7> cp:episodeCount "19"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/pink_cup_grid/cell/8> cp:episodeCount "18"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification> a cp:Verification ;
+    cp:hasFinding <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/0>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/1>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/10>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/100>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/101>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/102>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/103>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/104>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/105>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/106>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/107>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/108>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/109>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/11>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/110>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/111>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/112>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/113>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/114>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/115>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/116>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/117>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/118>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/119>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/12>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/120>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/121>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/122>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/123>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/124>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/125>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/126>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/127>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/128>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/129>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/13>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/130>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/131>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/132>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/133>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/134>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/135>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/136>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/137>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/138>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/139>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/14>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/140>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/141>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/142>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/143>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/144>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/145>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/146>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/147>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/148>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/149>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/15>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/150>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/151>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/152>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/153>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/154>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/155>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/156>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/157>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/16>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/17>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/18>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/19>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/2>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/20>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/21>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/22>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/23>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/24>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/25>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/26>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/27>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/28>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/29>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/3>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/30>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/31>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/32>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/33>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/34>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/35>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/36>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/37>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/38>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/39>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/4>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/40>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/41>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/42>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/43>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/44>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/45>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/46>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/47>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/48>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/49>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/5>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/50>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/51>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/52>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/53>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/54>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/55>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/56>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/57>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/58>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/59>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/6>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/60>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/61>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/62>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/63>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/64>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/65>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/66>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/67>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/68>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/69>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/7>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/70>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/71>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/72>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/73>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/74>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/75>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/76>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/77>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/78>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/79>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/8>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/80>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/81>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/82>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/83>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/84>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/85>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/86>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/87>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/88>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/89>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/9>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/90>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/91>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/92>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/93>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/94>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/95>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/96>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/97>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/98>,
+        <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/99> ;
+    cp:ofSpec <http://taica.course/cp/data/cup_stacking_v3/spec/object_pose> ;
+    cp:onDataset <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:passed true ;
+    cp:verifiedAt "2026-12-14T05:14:49+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/0> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 0: initial position of 'pink_cup' at (9.048182, 6.594848) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/1> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 102: initial position of 'pink_cup' at (9.010692, 6.590527) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/10> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 119: initial position of 'blue_cup' at (8.967573, 6.599399) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/100> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 236: initial position of 'blue_cup' at (8.79173, 6.58023) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/101> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 238: initial position of 'blue_cup' at (9.005259, 6.579627) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/102> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 241: initial position of 'blue_cup' at (8.861698, 6.372273) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/103> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 241: initial position of 'pink_cup' at (8.988712, 6.436781) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/104> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 244: initial position of 'pink_cup' at (9.202261, 6.511604) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/105> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 247: initial position of 'blue_cup' at (8.845856, 6.58697) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/106> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 248: initial position of 'blue_cup' at (8.917101, 6.585853) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/107> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 248: initial position of 'pink_cup' at (8.998796, 6.506954) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/108> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 24: initial position of 'pink_cup' at (8.989589, 6.365006) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/109> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 252: initial position of 'blue_cup' at (8.880707, 6.592952) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/11> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 122: initial position of 'blue_cup' at (8.791735, 6.406443) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/110> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 252: initial position of 'pink_cup' at (9.037031, 6.372354) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/111> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 257: initial position of 'pink_cup' at (9.076245, 6.36851) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/112> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 25: initial position of 'pink_cup' at (8.990844, 6.417693) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/113> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 262: initial position of 'pink_cup' at (9.195179, 6.376452) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/114> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 264: initial position of 'blue_cup' at (8.797337, 6.601566) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/115> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 264: initial position of 'pink_cup' at (9.20127, 6.375835) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/116> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 266: initial position of 'blue_cup' at (8.897217, 6.600995) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/117> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 267: initial position of 'pink_cup' at (9.138742, 6.600403) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/118> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 268: initial position of 'blue_cup' at (9.020535, 6.36703) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/119> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 269: initial position of 'blue_cup' at (8.813457, 6.379992) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/12> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 123: initial position of 'blue_cup' at (8.98881, 6.597667) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/120> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 271: initial position of 'blue_cup' at (8.800499, 6.585114) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/121> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 272: initial position of 'pink_cup' at (9.113492, 6.595228) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/122> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 278: initial position of 'blue_cup' at (8.814196, 6.36837) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/123> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 281: initial position of 'blue_cup' at (8.807146, 6.36586) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/124> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 29: initial position of 'blue_cup' at (9.018257, 6.445111) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/125> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 29: initial position of 'pink_cup' at (9.203428, 6.483399) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/126> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 30: initial position of 'pink_cup' at (8.987711, 6.54336) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/127> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 31: initial position of 'pink_cup' at (9.196515, 6.580726) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/128> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 33: initial position of 'blue_cup' at (8.790136, 6.580383) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/129> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 33: initial position of 'pink_cup' at (8.992365, 6.366905) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/13> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 124: initial position of 'blue_cup' at (8.79038, 6.531703) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/130> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 36: initial position of 'pink_cup' at (9.205046, 6.546794) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/131> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 37: initial position of 'blue_cup' at (8.811008, 6.59606) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/132> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 3: initial position of 'pink_cup' at (9.204786, 6.601776) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/133> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 42: initial position of 'pink_cup' at (8.988106, 6.364293) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/134> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 46: initial position of 'pink_cup' at (8.990525, 6.401017) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/135> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 4: initial position of 'blue_cup' at (8.888128, 6.374125) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/136> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 50: initial position of 'blue_cup' at (9.006961, 6.377858) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/137> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 52: initial position of 'pink_cup' at (9.117802, 6.379564) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/138> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 55: initial position of 'pink_cup' at (9.097987, 6.362961) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/139> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 57: initial position of 'pink_cup' at (8.992113, 6.577691) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/14> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 125: initial position of 'blue_cup' at (8.973068, 6.601424) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/140> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 58: initial position of 'blue_cup' at (9.01475, 6.500477) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/141> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 58: initial position of 'pink_cup' at (9.082163, 6.373705) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/142> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 59: initial position of 'blue_cup' at (8.794641, 6.516282) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/143> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 71: initial position of 'blue_cup' at (8.79889, 6.573318) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/144> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 71: initial position of 'pink_cup' at (9.191505, 6.590429) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/145> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 76: initial position of 'blue_cup' at (8.867931, 6.589703) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/146> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 76: initial position of 'pink_cup' at (9.059898, 6.37925) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/147> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 78: initial position of 'blue_cup' at (8.791766, 6.505604) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/148> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 7: initial position of 'pink_cup' at (9.205893, 6.578002) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/149> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 83: initial position of 'blue_cup' at (9.0077, 6.521126) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/15> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 126: initial position of 'pink_cup' at (9.081613, 6.592383) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/150> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 83: initial position of 'pink_cup' at (9.119644, 6.592551) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/151> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 90: initial position of 'pink_cup' at (9.158957, 6.600709) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/152> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 91: initial position of 'pink_cup' at (9.218658, 6.591506) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/153> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 92: initial position of 'pink_cup' at (9.017511, 6.595122) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/154> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 93: initial position of 'pink_cup' at (9.218091, 6.47894) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/155> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 94: initial position of 'pink_cup' at (8.990257, 6.418542) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/156> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 95: initial position of 'blue_cup' at (8.987297, 6.592111) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/157> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 9: initial position of 'blue_cup' at (8.994406, 6.603015) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/16> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 127: initial position of 'pink_cup' at (9.146132, 6.583197) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/17> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 129: initial position of 'pink_cup' at (9.223302, 6.422811) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/18> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 12: initial position of 'blue_cup' at (8.78529, 6.410259) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/19> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 130: initial position of 'blue_cup' at (8.938337, 6.580289) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/2> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 104: initial position of 'blue_cup' at (9.002563, 6.365347) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/20> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 131: initial position of 'pink_cup' at (8.986099, 6.387589) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/21> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 132: initial position of 'pink_cup' at (9.190782, 6.586064) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/22> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 133: initial position of 'pink_cup' at (9.05645, 6.587142) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/23> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 134: initial position of 'pink_cup' at (9.072079, 6.364899) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/24> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 136: initial position of 'pink_cup' at (9.13217, 6.593759) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/25> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 137: initial position of 'blue_cup' at (8.889433, 6.601606) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/26> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 138: initial position of 'pink_cup' at (8.997463, 6.597964) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/27> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 13: initial position of 'pink_cup' at (9.000561, 6.581144) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/28> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 141: initial position of 'pink_cup' at (8.99482, 6.60081) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/29> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 142: initial position of 'blue_cup' at (8.818533, 6.600435) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/3> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 104: initial position of 'pink_cup' at (9.215023, 6.38008) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/30> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 142: initial position of 'pink_cup' at (9.221439, 6.575762) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/31> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 144: initial position of 'blue_cup' at (8.940293, 6.36754) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/32> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 145: initial position of 'blue_cup' at (9.000125, 6.471571) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/33> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 147: initial position of 'blue_cup' at (8.797193, 6.428921) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/34> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 150: initial position of 'pink_cup' at (9.21644, 6.404501) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/35> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 151: initial position of 'pink_cup' at (9.025495, 6.594526) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/36> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 152: initial position of 'blue_cup' at (8.785601, 6.373815) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/37> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 155: initial position of 'blue_cup' at (8.796393, 6.459639) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/38> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 155: initial position of 'pink_cup' at (9.050926, 6.599468) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/39> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 15: initial position of 'pink_cup' at (9.188124, 6.369073) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/4> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 105: initial position of 'blue_cup' at (9.000852, 6.369427) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/40> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 162: initial position of 'pink_cup' at (9.007246, 6.584964) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/41> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 164: initial position of 'pink_cup' at (9.215322, 6.396967) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/42> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 165: initial position of 'blue_cup' at (9.015905, 6.510996) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/43> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 167: initial position of 'pink_cup' at (8.988763, 6.569505) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/44> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 168: initial position of 'blue_cup' at (9.00371, 6.400714) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/45> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 168: initial position of 'pink_cup' at (9.136879, 6.583429) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/46> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 16: initial position of 'blue_cup' at (8.917837, 6.37887) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/47> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 16: initial position of 'pink_cup' at (9.056545, 6.586241) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/48> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 170: initial position of 'blue_cup' at (8.79222, 6.518292) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/49> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 170: initial position of 'pink_cup' at (8.989748, 6.414919) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/5> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 105: initial position of 'pink_cup' at (9.004052, 6.589056) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/50> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 171: initial position of 'pink_cup' at (9.218705, 6.413467) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/51> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 172: initial position of 'blue_cup' at (9.011105, 6.435316) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/52> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 172: initial position of 'pink_cup' at (9.167818, 6.37908) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/53> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 173: initial position of 'blue_cup' at (8.892445, 6.36825) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/54> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 173: initial position of 'pink_cup' at (8.993126, 6.520916) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/55> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 174: initial position of 'blue_cup' at (8.853215, 6.375484) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/56> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 176: initial position of 'pink_cup' at (9.201143, 6.479753) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/57> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 178: initial position of 'pink_cup' at (9.09814, 6.366842) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/58> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 179: initial position of 'pink_cup' at (9.130973, 6.587775) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/59> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 183: initial position of 'blue_cup' at (8.94776, 6.37517) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/6> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 108: initial position of 'pink_cup' at (9.186615, 6.366992) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/60> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 183: initial position of 'pink_cup' at (9.150959, 6.363596) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/61> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 185: initial position of 'blue_cup' at (8.78846, 6.456419) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/62> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 189: initial position of 'blue_cup' at (8.795187, 6.4971) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/63> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 189: initial position of 'pink_cup' at (9.201713, 6.413569) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/64> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 191: initial position of 'blue_cup' at (8.79517, 6.487206) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/65> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 191: initial position of 'pink_cup' at (9.136168, 6.36584) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/66> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 194: initial position of 'blue_cup' at (8.794522, 6.589996) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/67> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 194: initial position of 'pink_cup' at (9.002086, 6.597908) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/68> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 195: initial position of 'blue_cup' at (8.798523, 6.59422) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/69> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 197: initial position of 'blue_cup' at (8.969073, 6.582773) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/7> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 113: initial position of 'blue_cup' at (8.793818, 6.552176) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/70> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 19: initial position of 'blue_cup' at (9.023741, 6.602351) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/71> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 19: initial position of 'pink_cup' at (8.99316, 6.41142) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/72> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 1: initial position of 'blue_cup' at (9.023703, 6.405927) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/73> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 201: initial position of 'blue_cup' at (8.859731, 6.377952) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/74> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 203: initial position of 'pink_cup' at (9.200668, 6.450171) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/75> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 205: initial position of 'blue_cup' at (8.858399, 6.373897) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/76> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 205: initial position of 'pink_cup' at (9.206529, 6.428052) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/77> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 206: initial position of 'pink_cup' at (8.984804, 6.374383) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/78> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 207: initial position of 'blue_cup' at (9.015493, 6.474903) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/79> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 207: initial position of 'pink_cup' at (9.204931, 6.527347) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/8> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 116: initial position of 'pink_cup' at (9.149616, 6.600004) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/80> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 210: initial position of 'pink_cup' at (9.050474, 6.363654) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/81> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 211: initial position of 'pink_cup' at (9.153063, 6.598232) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/82> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 212: initial position of 'blue_cup' at (8.869862, 6.596853) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/83> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 213: initial position of 'pink_cup' at (8.986714, 6.496531) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/84> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 215: initial position of 'blue_cup' at (8.912935, 6.591244) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/85> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 216: initial position of 'pink_cup' at (8.999946, 6.535947) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/86> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 219: initial position of 'blue_cup' at (8.799337, 6.381686) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/87> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 219: initial position of 'pink_cup' at (9.069151, 6.379207) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/88> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 223: initial position of 'blue_cup' at (9.011166, 6.497881) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/89> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 224: initial position of 'pink_cup' at (9.204399, 6.512077) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/9> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 118: initial position of 'pink_cup' at (9.099896, 6.596718) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/90> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 225: initial position of 'pink_cup' at (9.149055, 6.583298) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/91> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 226: initial position of 'pink_cup' at (8.989622, 6.574334) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/92> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 227: initial position of 'blue_cup' at (8.788111, 6.579036) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/93> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 228: initial position of 'pink_cup' at (9.209058, 6.388835) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/94> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 22: initial position of 'pink_cup' at (9.008579, 6.600525) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/95> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 230: initial position of 'blue_cup' at (8.795259, 6.565662) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/96> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 231: initial position of 'pink_cup' at (8.993862, 6.588232) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/97> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 233: initial position of 'pink_cup' at (9.205664, 6.561203) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/98> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 234: initial position of 'blue_cup' at (9.017551, 6.451797) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/object_pose/verification/finding/99> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_stacking_v3> ;
+    cp:message "Episode 235: initial position of 'blue_cup' at (8.787717, 6.425232) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+

@@ -1,0 +1,26 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix spec: <http://taica.course/cp/data/cup_stacking_v3/spec/image_augmentation/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_stacking_v3> cp:hasGeneralizationAxis spec:image_augmentation_axis .
+
+<http://taica.course/cp/data/cup_stacking_v3/spec/image_augmentation> a cp:Spec ;
+    cp:declaresAxis spec:image_augmentation_axis ;
+    cp:ingestedAt "2026-12-14T05:14:35+00:00"^^xsd:dateTime ;
+    cp:name "image_augmentation" ;
+    cp:sourcePath "/home/glows/physical-ai26-course-project/my_specs/image_augmentation.ttl" ;
+    cp:sourceSha256 "b5b133dda8d825772aa9066ff8e20bb5d6a6410217be77310c66e7e963447f61" .
+
+spec:rect_light_requirement a cp:LightingRequirement ;
+    cp:colorTemperatureMax 6500 ;
+    cp:colorTemperatureMin 3000 ;
+    cp:intensityMax 8000 ;
+    cp:intensityMin 2500 ;
+    cp:lightName "rect_light" ;
+    cp:minEpisodesPerCell 3 ;
+    cp:numBinsColorTemperature 3 ;
+    cp:numBinsIntensity 3 .
+
+spec:image_augmentation_axis a cp:ImageAugmentationAxis ;
+    cp:hasRequirement spec:rect_light_requirement .
+
