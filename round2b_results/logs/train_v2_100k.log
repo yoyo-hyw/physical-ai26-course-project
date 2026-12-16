@@ -1,0 +1,3237 @@
+INFO 2026-12-16 02:41:22 ot_train.py:197 {'batch_size': 8,
+ 'checkpoint_path': None,
+ 'dataset': {'episodes': None,
+             'image_transforms': {'enable': False,
+                                  'max_num_transforms': 3,
+                                  'random_order': False,
+                                  'tfs': {'affine': {'kwargs': {'degrees': [-5.0,
+                                                                            5.0],
+                                                                'translate': [0.05,
+                                                                              0.05]},
+                                                     'type': 'RandomAffine',
+                                                     'weight': 1.0},
+                                          'brightness': {'kwargs': {'brightness': [0.8,
+                                                                                   1.2]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'contrast': {'kwargs': {'contrast': [0.8,
+                                                                               1.2]},
+                                                       'type': 'ColorJitter',
+                                                       'weight': 1.0},
+                                          'hue': {'kwargs': {'hue': [-0.05,
+                                                                     0.05]},
+                                                  'type': 'ColorJitter',
+                                                  'weight': 1.0},
+                                          'saturation': {'kwargs': {'saturation': [0.5,
+                                                                                   1.5]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'sharpness': {'kwargs': {'sharpness': [0.5,
+                                                                                 1.5]},
+                                                        'type': 'SharpnessJitter',
+                                                        'weight': 1.0}}},
+             'repo_id': 'YoyoWu/cup_stacking_v2',
+             'revision': None,
+             'root': 'datasets/YoyoWu/cup_stacking_v2',
+             'streaming': False,
+             'use_imagenet_stats': True,
+             'video_backend': 'torchcodec'},
+ 'env': None,
+ 'eval': {'batch_size': 50, 'n_episodes': 50, 'use_async_envs': False},
+ 'eval_freq': 20000,
+ 'job_name': 'diffusion_cup_v2_160k',
+ 'log_freq': 200,
+ 'num_workers': 8,
+ 'optimizer': {'betas': [0.95, 0.999],
+               'eps': 1e-08,
+               'grad_clip_norm': 10.0,
+               'lr': 0.0001,
+               'type': 'adam',
+               'weight_decay': 1e-06},
+ 'output_dir': 'outputs/train/diffusion_cup_v2_160k',
+ 'peft': None,
+ 'policy': {'beta_end': 0.02,
+            'beta_schedule': 'squaredcos_cap_v2',
+            'beta_start': 0.0001,
+            'clip_sample': True,
+            'clip_sample_range': 1.0,
+            'compile_mode': 'reduce-overhead',
+            'compile_model': False,
+            'crop_is_random': True,
+            'crop_ratio': 1.0,
+            'crop_shape': None,
+            'device': 'cuda',
+            'diffusion_step_embed_dim': 128,
+            'do_mask_loss_for_padding': False,
+            'down_dims': [512, 1024, 2048],
+            'drop_n_last_frames': 7,
+            'horizon': 16,
+            'input_features': {},
+            'kernel_size': 5,
+            'license': None,
+            'n_action_steps': 8,
+            'n_groups': 8,
+            'n_obs_steps': 2,
+            'noise_scheduler_type': 'DDPM',
+            'normalization_mapping': {'ACTION': <NormalizationMode.MIN_MAX: 'MIN_MAX'>,
+                                      'STATE': <NormalizationMode.MIN_MAX: 'MIN_MAX'>,
+                                      'VISUAL': <NormalizationMode.MEAN_STD: 'MEAN_STD'>},
+            'num_inference_steps': None,
+            'num_train_timesteps': 100,
+            'optimizer_betas': [0.95, 0.999],
+            'optimizer_eps': 1e-08,
+            'optimizer_lr': 0.0001,
+            'optimizer_weight_decay': 1e-06,
+            'output_features': {},
+            'prediction_type': 'epsilon',
+            'pretrained_backbone_weights': None,
+            'pretrained_path': None,
+            'private': None,
+            'push_to_hub': True,
+            'repo_id': 'YoyoWu/diffusion_cup_v2_160k',
+            'resize_shape': None,
+            'scheduler_name': 'cosine',
+            'scheduler_warmup_steps': 500,
+            'spatial_softmax_num_keypoints': 32,
+            'tags': None,
+            'type': 'diffusion',
+            'use_amp': False,
+            'use_film_scale_modulation': True,
+            'use_group_norm': True,
+            'use_peft': False,
+            'use_separate_rgb_encoder_per_camera': False,
+            'vision_backbone': 'resnet18'},
+ 'rabc_epsilon': 1e-06,
+ 'rabc_head_mode': 'sparse',
+ 'rabc_kappa': 0.01,
+ 'rabc_progress_path': None,
+ 'rename_map': {},
+ 'resume': False,
+ 'save_checkpoint': True,
+ 'save_freq': 50000,
+ 'scheduler': {'name': 'cosine', 'num_warmup_steps': 500, 'type': 'diffuser'},
+ 'seed': 1000,
+ 'steps': 100000,
+ 'tolerance_s': 0.0001,
+ 'use_policy_training_preset': True,
+ 'use_rabc': False,
+ 'wandb': {'disable_artifact': False,
+           'enable': True,
+           'entity': None,
+           'mode': None,
+           'notes': None,
+           'project': 'lerobot',
+           'run_id': None}}
+INFO 2026-12-16 02:41:25 db_utils.py:117 Logs will be synced with wandb.
+INFO 2026-12-16 02:41:25 db_utils.py:118 Track this run --> https://wandb.ai/yoyo6666-personal/lerobot/runs/gi89kcds
+INFO 2026-12-16 02:41:25 ot_train.py:217 Creating dataset
+INFO 2026-12-16 02:41:25 eo_utils.py:106 Using video codec: libsvtav1
+INFO 2026-12-16 02:41:25 ot_train.py:235 Creating policy
+INFO 2026-12-16 02:41:27 ot_train.py:290 Creating optimizer and scheduler
+INFO 2026-12-16 02:41:27 ot_train.py:325 Output dir: outputs/train/diffusion_cup_v2_160k
+INFO 2026-12-16 02:41:27 ot_train.py:332 cfg.steps=100000 (100K)
+INFO 2026-12-16 02:41:27 ot_train.py:333 dataset.num_frames=62475 (62K)
+INFO 2026-12-16 02:41:27 ot_train.py:334 dataset.num_episodes=105
+INFO 2026-12-16 02:41:27 ot_train.py:337 Effective batch size: 8 x 1 = 8
+INFO 2026-12-16 02:41:27 ot_train.py:338 num_learnable_params=266801960 (267M)
+INFO 2026-12-16 02:41:27 ot_train.py:339 num_total_params=266801960 (267M)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+INFO 2026-12-16 05:04:26 ot_train.py:455 Checkpoint policy after step 50000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+INFO 2026-12-16 06:59:30 ot_train.py:455 Checkpoint policy after step 100000
+
+INFO 2026-12-16 06:59:43 ot_train.py:529 End of training
+
+
+
+
+  ...v2_160k/model.safetensors:   0%|          |  656kB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   0%|          |  656kB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   0%|          |  656kB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   0%|          |  656kB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   0%|          | 1.31MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   0%|          | 1.31MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   0%|          | 2.62MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   0%|          | 5.25MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   0%|          | 5.25MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   0%|          | 5.25MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   1%|          | 7.21MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   1%|          | 9.18MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   1%|          | 11.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   1%|          | 11.1MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   1%|          | 13.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   1%|▏         | 14.4MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   1%|▏         | 14.4MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 17.0MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 17.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 17.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 19.7MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 19.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 19.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 21.6MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 21.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 21.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 23.6MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 23.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 24.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   2%|▏         | 24.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 26.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 26.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 26.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 28.8MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 28.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 30.2MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 30.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 32.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 32.1MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 32.1MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 34.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 34.1MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 36.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   3%|▎         | 36.1MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▎         | 37.4MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   4%|▎         | 37.4MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▎         | 37.4MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▎         | 39.3MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   4%|▎         | 39.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▎         | 39.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 41.3MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 41.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 41.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 43.3MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 43.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 43.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 43.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 44.6MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 44.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 44.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 44.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 46.6MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 46.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 46.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 46.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   4%|▍         | 46.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 48.5MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 48.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 48.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 48.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 49.8MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 49.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 49.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 49.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 49.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 49.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 51.8MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 51.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 51.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 51.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 51.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▍         | 51.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 53.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 55.7MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 55.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 55.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 55.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 55.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 55.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 57.7MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 57.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 57.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 57.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 57.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   5%|▌         | 57.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 59.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 61.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 62.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 64.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▌         | 66.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 66.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 67.0MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   6%|▋         | 67.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 71.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 72.7MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 74.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 76.2MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 76.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 76.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 76.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 76.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 76.2MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 77.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 77.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 77.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 77.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 77.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 77.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 79.0MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 79.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 79.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   7%|▋         | 79.0MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 80.8MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 80.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 80.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 82.5MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 82.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 82.5MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 83.6MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 83.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 83.6MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 85.3MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 85.3MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 87.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 87.1MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 88.8MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 88.8MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 89.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   8%|▊         | 89.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   9%|▊         | 91.6MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▊         | 93.4MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▊         | 93.4MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   9%|▉         | 95.1MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▉         | 96.2MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▉         | 97.9MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▉         | 97.9MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:   9%|▉         | 99.7MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▉         |  101MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:   9%|▉         |  101MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  103MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  103MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  103MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  103MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  105MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  105MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  105MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  105MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  107MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  107MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  107MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|▉         |  107MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  108MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  108MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  108MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  108MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  109MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  109MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  109MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  109MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  109MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  111MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  111MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  111MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  10%|█         |  111MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  112MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  112MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  112MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  114MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  114MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  114MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  114MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  116MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  116MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  116MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  116MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  117MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  117MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  117MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  117MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  119MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  119MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  119MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█         |  119MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  120MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  120MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  120MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  120MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  122MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  122MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  11%|█▏        |  122MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  124MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  124MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  124MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  124MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  125MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  125MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  125MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  127MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  127MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  127MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  128MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  128MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  129MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  129MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  129MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  131MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  131MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  133MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  12%|█▏        |  133MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  134MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  135MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  135MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  135MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  135MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  137MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  139MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  141MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  141MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  13%|█▎        |  141MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  14%|█▎        |  146MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  14%|█▎        |  146MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  14%|█▍        |  148MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  14%|█▍        |  148MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  14%|█▍        |  152MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  14%|█▍        |  152MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  14%|█▍        |  154MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  15%|█▍        |  155MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  15%|█▍        |  155MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  15%|█▍        |  157MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  15%|█▍        |  159MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  15%|█▌        |  161MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  15%|█▌        |  161MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  15%|█▌        |  163MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  15%|█▌        |  165MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  167MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  167MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  169MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  169MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  171MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  172MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  16%|█▌        |  172MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  16%|█▋        |  174MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  16%|█▋        |  174MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  176MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  178MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  178MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  180MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  182MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  182MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  184MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  184MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  17%|█▋        |  185MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  187MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  187MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  189MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  191MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  191MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  192MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  194MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  194MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  18%|█▊        |  196MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▊        |  198MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▊        |  200MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▊        |  200MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  201MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  205MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  205MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  205MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  205MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  207MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  19%|█▉        |  207MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  209MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  209MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  209MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  211MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  211MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  211MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  213MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  213MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|█▉        |  213MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|██        |  214MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  20%|██        |  219MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  20%|██        |  219MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  20%|██        |  219MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  221MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  221MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  221MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  222MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  222MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  224MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  21%|██        |  226MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  21%|██▏       |  228MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  21%|██▏       |  228MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  229MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  231MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  231MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  235MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  235MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  235MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  238MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  238MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  22%|██▏       |  238MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  242MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  242MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  244MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  246MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  246MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  247MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  249MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  249MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  23%|██▎       |  251MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  24%|██▎       |  253MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  255MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  255MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  256MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  258MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  258MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  261MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  24%|██▍       |  261MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  25%|██▍       |  263MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  25%|██▍       |  265MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  25%|██▍       |  265MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  25%|██▍       |  267MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  25%|██▌       |  269MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  25%|██▌       |  269MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  25%|██▌       |  270MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  25%|██▌       |  272MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  25%|██▌       |  272MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  26%|██▌       |  274MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  26%|██▌       |  275MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  26%|██▌       |  277MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  26%|██▌       |  277MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  26%|██▌       |  279MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  26%|██▋       |  281MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  26%|██▋       |  283MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  284MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  284MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  287MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  289MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  291MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  293MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  27%|██▋       |  293MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  296MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  296MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  300MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  300MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  300MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  303MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  28%|██▊       |  303MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  29%|██▉       |  307MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  29%|██▉       |  307MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  29%|██▉       |  308MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  29%|██▉       |  310MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  29%|██▉       |  312MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  29%|██▉       |  312MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  30%|██▉       |  316MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  30%|██▉       |  316MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  30%|██▉       |  319MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  30%|██▉       |  319MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  30%|███       |  320MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  30%|███       |  322MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  30%|███       |  323MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  30%|███       |  325MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  30%|███       |  325MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  30%|███       |  325MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  31%|███       |  327MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  31%|███       |  327MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  31%|███       |  329MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  31%|███       |  329MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  31%|███       |  329MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  32%|███▏      |  337MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  32%|███▏      |  337MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  32%|███▏      |  339MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  32%|███▏      |  339MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  32%|███▏      |  342MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  32%|███▏      |  345MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  33%|███▎      |  349MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  33%|███▎      |  351MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  33%|███▎      |  353MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  33%|███▎      |  353MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  34%|███▎      |  358MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  360MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  360MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  364MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  364MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  365MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  365MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  34%|███▍      |  367MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  35%|███▍      |  371MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  35%|███▌      |  377MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  35%|███▌      |  377MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  36%|███▌      |  381MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  36%|███▌      |  385MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  36%|███▌      |  386MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  36%|███▌      |  386MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  36%|███▋      |  389MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  37%|███▋      |  395MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  38%|███▊      |  405MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  38%|███▊      |  405MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  38%|███▊      |  409MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  39%|███▊      |  412MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  40%|███▉      |  425MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  40%|████      |  428MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  41%|████      |  432MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  41%|████      |  434MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  41%|████      |  437MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  42%|████▏     |  445MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  42%|████▏     |  451MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  43%|████▎     |  458MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  43%|████▎     |  461MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  44%|████▍     |  468MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  44%|████▍     |  470MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  44%|████▍     |  473MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  45%|████▍     |  478MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  45%|████▌     |  485MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  45%|████▌     |  485MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  46%|████▌     |  490MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  46%|████▌     |  493MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  47%|████▋     |  496MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  47%|████▋     |  502MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  47%|████▋     |  502MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  48%|████▊     |  508MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  48%|████▊     |  510MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  48%|████▊     |  513MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  48%|████▊     |  517MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  49%|████▊     |  518MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  49%|████▉     |  520MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  49%|████▉     |  524MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  49%|████▉     |  527MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  50%|█████     |  536MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  51%|█████     |  545MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  51%|█████     |  547MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  52%|█████▏    |  551MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  52%|█████▏    |  558MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  52%|█████▏    |  560MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  53%|█████▎    |  562MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  54%|█████▎    |  572MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  54%|█████▍    |  574MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  54%|█████▍    |  578MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  54%|█████▍    |  579MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  55%|█████▍    |  583MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  55%|█████▌    |  587MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  55%|█████▌    |  589MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  56%|█████▌    |  593MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  56%|█████▌    |  596MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  57%|█████▋    |  603MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  57%|█████▋    |  609MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  57%|█████▋    |  609MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  57%|█████▋    |  610MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  58%|█████▊    |  617MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  58%|█████▊    |  621MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  58%|█████▊    |  622MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  58%|█████▊    |  624MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  59%|█████▉    |  630MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  59%|█████▉    |  631MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  60%|█████▉    |  637MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  60%|█████▉    |  640MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  60%|██████    |  645MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  61%|██████    |  648MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  61%|██████    |  651MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  61%|██████    |  652MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  61%|██████▏   |  656MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  62%|██████▏   |  658MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  62%|██████▏   |  665MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  63%|██████▎   |  669MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  63%|██████▎   |  670MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  63%|██████▎   |  674MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  64%|██████▎   |  680MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  64%|██████▍   |  681MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  64%|██████▍   |  682MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  64%|██████▍   |  685MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  64%|██████▍   |  688MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  65%|██████▍   |  693MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  66%|██████▌   |  700MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  66%|██████▌   |  700MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  66%|██████▌   |  703MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  66%|██████▋   |  708MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  66%|██████▋   |  708MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  67%|██████▋   |  712MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  67%|██████▋   |  717MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  68%|██████▊   |  724MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  68%|██████▊   |  726MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  68%|██████▊   |  730MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  69%|██████▊   |  732MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  69%|██████▉   |  737MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  70%|██████▉   |  743MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  70%|███████   |  748MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  70%|███████   |  749MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  71%|███████   |  754MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  71%|███████   |  758MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  71%|███████▏  |  761MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  72%|███████▏  |  767MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  72%|███████▏  |  773MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  73%|███████▎  |  774MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  73%|███████▎  |  775MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  73%|███████▎  |  777MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  73%|███████▎  |  783MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  74%|███████▍  |  788MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  74%|███████▍  |  788MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  74%|███████▍  |  792MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  75%|███████▍  |  795MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  75%|███████▍  |  797MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  75%|███████▌  |  804MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  76%|███████▌  |  808MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  76%|███████▌  |  808MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  76%|███████▌  |  814MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  76%|███████▋  |  815MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  77%|███████▋  |  825MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  77%|███████▋  |  825MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  78%|███████▊  |  830MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  78%|███████▊  |  832MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  78%|███████▊  |  835MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  79%|███████▉  |  841MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  79%|███████▉  |  844MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  80%|███████▉  |  850MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  80%|███████▉  |  852MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  80%|████████  |  857MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  81%|████████  |  861MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  81%|████████  |  865MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  81%|████████▏ |  868MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  82%|████████▏ |  872MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  82%|████████▏ |  873MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  82%|████████▏ |  877MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  83%|████████▎ |  881MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  83%|████████▎ |  883MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  83%|████████▎ |  886MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  83%|████████▎ |  890MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  84%|████████▎ |  892MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  84%|████████▍ |  894MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  84%|████████▍ |  896MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  84%|████████▍ |  899MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  85%|████████▍ |  905MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  85%|████████▌ |  908MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  85%|████████▌ |  910MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  86%|████████▌ |  913MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  86%|████████▌ |  916MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  86%|████████▌ |  918MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  86%|████████▌ |  920MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  87%|████████▋ |  925MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  87%|████████▋ |  928MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  87%|████████▋ |  932MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  88%|████████▊ |  935MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  88%|████████▊ |  936MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  88%|████████▊ |  938MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  88%|████████▊ |  943MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  88%|████████▊ |  944MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  89%|████████▉ |  948MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  89%|████████▉ |  952MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  89%|████████▉ |  955MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  90%|████████▉ |  957MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  90%|████████▉ |  957MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  90%|█████████ |  965MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  91%|█████████ |  966MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  91%|█████████ |  969MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  91%|█████████ |  970MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  91%|█████████ |  973MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  92%|█████████▏|  977MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  92%|█████████▏|  978MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  92%|█████████▏|  982MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  92%|█████████▏|  982MB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  92%|█████████▏|  987MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  93%|█████████▎|  992MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  93%|█████████▎|  994MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  94%|█████████▎|  999MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  94%|█████████▎|  999MB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  94%|█████████▍| 1.00GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  94%|█████████▍| 1.01GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  95%|█████████▍| 1.01GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  95%|█████████▍| 1.01GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  95%|█████████▌| 1.02GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  96%|█████████▌| 1.02GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  96%|█████████▌| 1.02GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  96%|█████████▌| 1.03GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.03GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.03GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.03GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.03GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.04GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.04GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  97%|█████████▋| 1.04GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  98%|█████████▊| 1.04GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  98%|█████████▊| 1.04GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  98%|█████████▊| 1.05GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  98%|█████████▊| 1.05GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  98%|█████████▊| 1.05GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  99%|█████████▊| 1.05GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  99%|█████████▊| 1.05GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors:  99%|█████████▉| 1.06GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  99%|█████████▉| 1.06GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  99%|█████████▉| 1.06GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors:  99%|█████████▉| 1.06GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.06GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.06GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|█████████▉| 1.07GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            [A[A
+
+
+  ...v2_160k/model.safetensors: 100%|██████████| 1.07GB / 1.07GB            
+INFO 2026-12-16 07:02:30 etrained.py:246 Model pushed to https://huggingface.co/YoyoWu/diffusion_cup_v2_160k
+
+
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            
+
+
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            [A[A
+
+
+  ...zer_processor.safetensors: 100%|██████████| 12.5kB / 12.5kB            

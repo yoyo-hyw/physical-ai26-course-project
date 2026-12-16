@@ -1,0 +1,58 @@
+Uninstalled 2 packages in 4ms
+Installed 2 packages in 5ms
+Store   : stores/cup_stacking_v2
+Spec    : object_pose
+Rollout : 20261216-093856  (eval/cup_stacking_eval.py, seed 42)
+Runs    : 50 finished, 35 succeeded
+
+[blue_cup] your area x=8.800..9.000 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 3 episodes each
+  covered: 8/9 sampled cells, 43/50 runs (86%)
+  success: 33/43 covered vs 2/7 not covered
+
+[pink_cup] your area x=9.000..9.200 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 50/50 runs (100%)
+  success: 35/50 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 43/50 runs (86%)
+  success 33/43 in distribution vs 2/7 outside
+
+Record more episodes here (3 more at least; cells with failed rollout runs first):
+  blue_cup cell (i=0, j=2) x=[8.800, 8.867] y=[6.513, 6.580] centre (8.833, 6.547): has 0, needs 3 more; 7 rollout run(s) started here, 5 failed
+
+WARNING   'blue_cup': 1 of 9 sampled cell(s) are not covered by the dataset (7 run(s), 5 failed)  [blue_cup/cell/(0, 2)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+Store   : stores/cup_stacking_v2
+Spec    : image_augmentation
+Rollout : 20261216-093856  (eval/cup_stacking_eval.py, seed 42)
+Runs    : 50 finished, 35 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 3 episodes each
+  covered: 50/50 runs (100%)
+  success: 35/50 covered vs 0/0 not covered
+
+In distribution (covered on every axis: image_augmentation): 50/50 runs (100%)
+  success 35/50 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : 20261216-093856
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 43/50 runs (86%)
+  success 33/43 in distribution vs 2/7 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/cup_stacking_v2/findings/
+Figures written to stores/cup_stacking_v2/figures/compare/ (3):
+  stores/cup_stacking_v2/figures/compare/object_pose__20261216-093856__blue_cup.png
+  stores/cup_stacking_v2/figures/compare/object_pose__20261216-093856__pink_cup.png
+  stores/cup_stacking_v2/figures/compare/image_augmentation__20261216-093856__rect_light.png
