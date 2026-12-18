@@ -1,0 +1,157 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'policy_preprocessor_step_3_normalizer_processor.safetensors' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/KTJX-ilfk9YZ9PyHew1aNVsbRpk=.a9ac7a411f07cccb343bccc8a0729e241e21b0842428f74f9f039d88842714fb.incomplete'
+Downloading 'model.safetensors' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.e467530935ba0557a5a5c7adf9d56843e00863ac72449a515e336cc6b88e6319.incomplete'
+Downloading 'policy_postprocessor_step_0_unnormalizer_processor.safetensors' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/v3ZsRgUbr2uP9oX0M65G05JpmcY=.a9ac7a411f07cccb343bccc8a0729e241e21b0842428f74f9f039d88842714fb.incomplete'
+Downloading '.gitattributes' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Downloading 'config.json' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.d4171ad7959f86cd9f46ac07dfde7c229fc631d1.incomplete'
+Downloading 'README.md' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.35168cdc1dfedf2e8eda5228a17f6c38254f48e1.incomplete'
+Downloading 'policy_postprocessor.json' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/X2g7UNq7DXuEoJRqAditBg4Y6Kg=.7f3d1455ad86832c79e49187567da5d47aa068e7.incomplete'
+Downloading 'policy_preprocessor.json' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/nLTUUgZhacDJIiwj_-WDKwdZVT0=.c7ddebe581f2032f63d45ea5161a28bc1de8194a.incomplete'
+Download complete. Moving file to checkpoints/r5/v2_100k/.gitattributes
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:05,  1.49it/s]Download complete. Moving file to checkpoints/r5/v2_100k/config.json
+Download complete. Moving file to checkpoints/r5/v2_100k/README.md
+Download complete. Moving file to checkpoints/r5/v2_100k/policy_postprocessor.json
+Download complete. Moving file to checkpoints/r5/v2_100k/policy_preprocessor.json
+Downloading 'train_config.json' to 'checkpoints/r5/v2_100k/.cache/huggingface/download/h0POgHcaMMWzN_7b04nXzkOh13M=.e4d2b324a95cf891d32eff1466e2874e61a659a9.incomplete'
+Download complete. Moving file to checkpoints/r5/v2_100k/train_config.json
+Download complete. Moving file to checkpoints/r5/v2_100k/policy_preprocessor_step_3_normalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v2_100k/policy_postprocessor_step_0_unnormalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v2_100k/model.safetensors
+Fetching 9 files:  44%|████▍     | 4/9 [00:31<00:42,  8.40s/it]Fetching 9 files: 100%|██████████| 9/9 [00:31<00:00,  3.48s/it]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v2_100k
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'policy_postprocessor_step_0_unnormalizer_processor.safetensors' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/v3ZsRgUbr2uP9oX0M65G05JpmcY=.a9ac7a411f07cccb343bccc8a0729e241e21b0842428f74f9f039d88842714fb.incomplete'
+Downloading 'policy_preprocessor_step_3_normalizer_processor.safetensors' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/KTJX-ilfk9YZ9PyHew1aNVsbRpk=.a9ac7a411f07cccb343bccc8a0729e241e21b0842428f74f9f039d88842714fb.incomplete'
+Downloading 'model.safetensors' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.ce02855d144c4f1737fdaea5ba5801e1423a0ff682164a7dc7649a1a874c1950.incomplete'
+Downloading 'policy_postprocessor.json' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/X2g7UNq7DXuEoJRqAditBg4Y6Kg=.7f3d1455ad86832c79e49187567da5d47aa068e7.incomplete'
+Downloading '.gitattributes' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Downloading 'policy_preprocessor.json' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/nLTUUgZhacDJIiwj_-WDKwdZVT0=.c7ddebe581f2032f63d45ea5161a28bc1de8194a.incomplete'
+Downloading 'config.json' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.afab913760ef39b92bc386b4a68f688feb86b526.incomplete'
+Downloading 'README.md' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.80f60c2f7203dd92304b74604f35dd56241c22bb.incomplete'
+Download complete. Moving file to checkpoints/r5/v2_160k/policy_postprocessor.json
+Download complete. Moving file to checkpoints/r5/v2_160k/.gitattributes
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:05,  1.48it/s]Download complete. Moving file to checkpoints/r5/v2_160k/config.json
+Download complete. Moving file to checkpoints/r5/v2_160k/README.md
+Download complete. Moving file to checkpoints/r5/v2_160k/policy_preprocessor.json
+Downloading 'train_config.json' to 'checkpoints/r5/v2_160k/.cache/huggingface/download/h0POgHcaMMWzN_7b04nXzkOh13M=.34d397d667f8e7383271f23b7e4bc754f8c3e022.incomplete'
+Download complete. Moving file to checkpoints/r5/v2_160k/train_config.json
+Download complete. Moving file to checkpoints/r5/v2_160k/policy_postprocessor_step_0_unnormalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v2_160k/policy_preprocessor_step_3_normalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v2_160k/model.safetensors
+Fetching 9 files:  44%|████▍     | 4/9 [00:31<00:42,  8.47s/it]Fetching 9 files: 100%|██████████| 9/9 [00:31<00:00,  3.50s/it]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v2_160k
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'policy_preprocessor_step_3_normalizer_processor.safetensors' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/KTJX-ilfk9YZ9PyHew1aNVsbRpk=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'policy_postprocessor_step_0_unnormalizer_processor.safetensors' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/v3ZsRgUbr2uP9oX0M65G05JpmcY=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'model.safetensors' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.09f255f90f8a51da76d672538f3709c796c10059a85be6abfefe59ca6b31e9dc.incomplete'
+Downloading 'config.json' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.046d63a1e6f9ebbd0a7d707dc1cbb0181b23c4ac.incomplete'
+Downloading 'README.md' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.0732e5b36cc438c7d878eb5dc7552730ddceae59.incomplete'
+Downloading 'policy_postprocessor.json' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/X2g7UNq7DXuEoJRqAditBg4Y6Kg=.7f3d1455ad86832c79e49187567da5d47aa068e7.incomplete'
+Downloading 'policy_preprocessor.json' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/nLTUUgZhacDJIiwj_-WDKwdZVT0=.c7ddebe581f2032f63d45ea5161a28bc1de8194a.incomplete'
+Downloading '.gitattributes' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Download complete. Moving file to checkpoints/r5/v3_100k/policy_postprocessor.json
+Download complete. Moving file to checkpoints/r5/v3_100k/README.md
+Download complete. Moving file to checkpoints/r5/v3_100k/config.json
+Download complete. Moving file to checkpoints/r5/v3_100k/.gitattributes
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:06,  1.26it/s]Download complete. Moving file to checkpoints/r5/v3_100k/policy_preprocessor.json
+Downloading 'train_config.json' to 'checkpoints/r5/v3_100k/.cache/huggingface/download/h0POgHcaMMWzN_7b04nXzkOh13M=.7cb6a543e6846aecb6d585edb0f45c8c9655dc3d.incomplete'
+Download complete. Moving file to checkpoints/r5/v3_100k/train_config.json
+Download complete. Moving file to checkpoints/r5/v3_100k/policy_preprocessor_step_3_normalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v3_100k/policy_postprocessor_step_0_unnormalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v3_100k/model.safetensors
+Fetching 9 files:  44%|████▍     | 4/9 [00:28<00:37,  7.53s/it]Fetching 9 files: 100%|██████████| 9/9 [00:28<00:00,  3.12s/it]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v3_100k
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Downloading 'policy_preprocessor_step_3_normalizer_processor.safetensors' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/KTJX-ilfk9YZ9PyHew1aNVsbRpk=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'policy_postprocessor_step_0_unnormalizer_processor.safetensors' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/v3ZsRgUbr2uP9oX0M65G05JpmcY=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'README.md' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.1f9a95773b8466b96021455a6056ee35c435149e.incomplete'
+Downloading 'policy_preprocessor.json' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/nLTUUgZhacDJIiwj_-WDKwdZVT0=.c7ddebe581f2032f63d45ea5161a28bc1de8194a.incomplete'
+Downloading 'policy_postprocessor.json' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/X2g7UNq7DXuEoJRqAditBg4Y6Kg=.7f3d1455ad86832c79e49187567da5d47aa068e7.incomplete'
+Downloading 'model.safetensors' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.a8d1a8eb305d4193b1abed6d663ed3696c43057f9bce1c3dc09bcb2401ff2429.incomplete'
+Downloading '.gitattributes' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Download complete. Moving file to checkpoints/r5/v3_160k/README.md
+Download complete. Moving file to checkpoints/r5/v3_160k/policy_preprocessor.json
+Download complete. Moving file to checkpoints/r5/v3_160k/policy_postprocessor.json
+Downloading 'config.json' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.d16cfa279812971a65f43a48b0d8fb7fc5dcea6c.incomplete'
+Download complete. Moving file to checkpoints/r5/v3_160k/config.json
+Download complete. Moving file to checkpoints/r5/v3_160k/.gitattributes
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:03,  2.25it/s]Downloading 'train_config.json' to 'checkpoints/r5/v3_160k/.cache/huggingface/download/h0POgHcaMMWzN_7b04nXzkOh13M=.e666e5d7911125aa07d1cf76bc5a007d55c39aec.incomplete'
+Download complete. Moving file to checkpoints/r5/v3_160k/train_config.json
+Download complete. Moving file to checkpoints/r5/v3_160k/policy_postprocessor_step_0_unnormalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v3_160k/policy_preprocessor_step_3_normalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v3_160k/model.safetensors
+Fetching 9 files:  44%|████▍     | 4/9 [00:26<00:36,  7.24s/it]Fetching 9 files: 100%|██████████| 9/9 [00:26<00:00,  2.99s/it]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v3_160k
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Downloading 'checkpoint-100000/model.safetensors' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/xGOKKLRSlIhH692hSVvI1-gpoa8=.8da98ad75208f35181582738a7f875d79f3427e7e01dc52cf105faad36abc0fd.incomplete'
+Downloading 'checkpoint-100000/policy_preprocessor_step_3_normalizer_processor.safetensors' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/KTJX-ilfk9YZ9PyHew1aNVsbRpk=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'checkpoint-100000/policy_postprocessor_step_0_unnormalizer_processor.safetensors' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/v3ZsRgUbr2uP9oX0M65G05JpmcY=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'checkpoint-100000/config.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/8_PA_wEVGiVa2goH2H4KQOQpvVY=.903c1508bb4e2a647cf6fa4c00f1be3bf3b7e08d.incomplete'
+Downloading 'checkpoint-100000/policy_preprocessor.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/nLTUUgZhacDJIiwj_-WDKwdZVT0=.c7ddebe581f2032f63d45ea5161a28bc1de8194a.incomplete'
+Downloading 'checkpoint-100000/policy_postprocessor.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/X2g7UNq7DXuEoJRqAditBg4Y6Kg=.7f3d1455ad86832c79e49187567da5d47aa068e7.incomplete'
+Downloading '.gitattributes' to 'checkpoints/r5/v4b/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Downloading 'README.md' to 'checkpoints/r5/v4b/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.9a445f94ddae0b42b35e607d8918a3eff4018961.incomplete'
+Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/policy_preprocessor.json
+Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/policy_postprocessor.json
+Download complete. Moving file to checkpoints/r5/v4b/.gitattributes
+Fetching 16 files:   6%|▋         | 1/16 [00:00<00:10,  1.42it/s]Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/config.json
+Download complete. Moving file to checkpoints/r5/v4b/README.md
+Downloading 'model.safetensors' to 'checkpoints/r5/v4b/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.34fa00e7c0550278ee6d79449c04bc7f69e2f998851f023fd286bf7eb6713639.incomplete'
+Downloading 'policy_postprocessor_step_0_unnormalizer_processor.safetensors' to 'checkpoints/r5/v4b/.cache/huggingface/download/v3ZsRgUbr2uP9oX0M65G05JpmcY=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'checkpoint-100000/train_config.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/checkpoint-100000/h0POgHcaMMWzN_7b04nXzkOh13M=.e13fad78bfdeca373789abdbc11fa8fcc2eb1a13.incomplete'
+Downloading 'config.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.913bcb04ad3a7f14039034359fda0d195265700d.incomplete'
+Downloading 'policy_postprocessor.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/X2g7UNq7DXuEoJRqAditBg4Y6Kg=.7f3d1455ad86832c79e49187567da5d47aa068e7.incomplete'
+Download complete. Moving file to checkpoints/r5/v4b/config.json
+Download complete. Moving file to checkpoints/r5/v4b/policy_postprocessor.json
+Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/train_config.json
+Downloading 'policy_preprocessor_step_3_normalizer_processor.safetensors' to 'checkpoints/r5/v4b/.cache/huggingface/download/KTJX-ilfk9YZ9PyHew1aNVsbRpk=.4b95bc42dca9571d9944900c4b03c27ff2ce755b9036c99f0aa465c1672b0084.incomplete'
+Downloading 'policy_preprocessor.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/nLTUUgZhacDJIiwj_-WDKwdZVT0=.c7ddebe581f2032f63d45ea5161a28bc1de8194a.incomplete'
+Downloading 'train_config.json' to 'checkpoints/r5/v4b/.cache/huggingface/download/h0POgHcaMMWzN_7b04nXzkOh13M=.7f658752ebc3ec4c8335256660d74e8faec85559.incomplete'
+Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/policy_preprocessor_step_3_normalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/policy_postprocessor_step_0_unnormalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v4b/policy_postprocessor_step_0_unnormalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v4b/policy_preprocessor.json
+Download complete. Moving file to checkpoints/r5/v4b/train_config.json
+Download complete. Moving file to checkpoints/r5/v4b/policy_preprocessor_step_3_normalizer_processor.safetensors
+Download complete. Moving file to checkpoints/r5/v4b/model.safetensors
+Download complete. Moving file to checkpoints/r5/v4b/checkpoint-100000/model.safetensors
+Fetching 16 files:  25%|██▌       | 4/16 [00:53<02:51, 14.29s/it]Fetching 16 files: 100%|██████████| 16/16 [00:53<00:00,  3.32s/it]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v4b
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:01,  3.91it/s]Downloading 'meta/info.json' to 'datasets/YoyoWu/cup_stacking_v1/.cache/huggingface/download/meta/c-Q9HGFI0JpMTOZ5pylhXwaYu2U=.14719214ceefe6c7828875f46b18ab9db066b93f.incomplete'
+Downloading 'meta/stats.json' to 'datasets/YoyoWu/cup_stacking_v1/.cache/huggingface/download/meta/b96sC8rCl6ISzlk4iRUGFDDYzCg=.2f2b1b6d141d20e2b520e92e11fae19ecbd3e9f8.incomplete'
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v1/meta/info.json
+Fetching 5 files:  60%|██████    | 3/5 [00:00<00:00,  3.87it/s]Download complete. Moving file to datasets/YoyoWu/cup_stacking_v1/meta/stats.json
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  6.36it/s]
+/home/glows/physical-ai26-course-project/datasets/YoyoWu/cup_stacking_v1
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 6403.52it/s]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v2_100k
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 5803.03it/s]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v2_160k
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 5493.12it/s]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v3_100k
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2997.83it/s]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v3_160k
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files: 100%|██████████| 16/16 [00:00<00:00, 1933.03it/s]
+/home/glows/physical-ai26-course-project/checkpoints/r5/v4b
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 5042.44it/s]
+/home/glows/physical-ai26-course-project/datasets/YoyoWu/cup_stacking_v1
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Still waiting to acquire lock on datasets/YoyoWu/cup_stacking_v2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Downloading 'meta/tasks.parquet' to 'datasets/YoyoWu/cup_stacking_v2/.cache/huggingface/download/meta/zpI_TpC7Vh3pdKT0qDPhIBYhxfs=.a7d5e5c9a4244ce6978fba5d331885820b832e5520afd3c9b45db02f0ba4163b.incomplete'
+Downloading 'data/chunk-000/file-000.parquet' to 'datasets/YoyoWu/cup_stacking_v2/.cache/huggingface/download/data/chunk-000/Rk5xtNxR079Ysk7EiCU6jR-aXfw=.a497d43e5c5236c90c244d4740c7f13dba34a39a8458bcf3470588524b52f9f0.incomplete'
+Downloading 'meta/info.json' to 'datasets/YoyoWu/cup_stacking_v2/.cache/huggingface/download/meta/c-Q9HGFI0JpMTOZ5pylhXwaYu2U=.1333287cc1bf6c0e7a1fcd116a673d10a78b91a8.incomplete'
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v2/meta/info.json
+Downloading 'meta/episodes/chunk-000/file-000.parquet' to 'datasets/YoyoWu/cup_stacking_v2/.cache/huggingface/download/meta/episodes/chunk-000/Rk5xtNxR079Ysk7EiCU6jR-aXfw=.fb3ab6ca478e46ccc8cfaf8627d65eddfeeca5b5784105a6614b3aa965f49d78.incomplete'
+Downloading 'meta/stats.json' to 'datasets/YoyoWu/cup_stacking_v2/.cache/huggingface/download/meta/b96sC8rCl6ISzlk4iRUGFDDYzCg=.ee9fef4abc7dd580b473fe92c81836afa317e926.incomplete'
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v2/meta/stats.json
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v2/meta/tasks.parquet
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v2/meta/episodes/chunk-000/file-000.parquet
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v2/data/chunk-000/file-000.parquet
+Fetching 5 files:  20%|██        | 1/5 [00:02<00:10,  2.66s/it]Fetching 5 files: 100%|██████████| 5/5 [00:02<00:00,  1.88it/s]
+/home/glows/physical-ai26-course-project/datasets/YoyoWu/cup_stacking_v2
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Downloading 'meta/tasks.parquet' to 'datasets/YoyoWu/cup_stacking_v3/.cache/huggingface/download/meta/zpI_TpC7Vh3pdKT0qDPhIBYhxfs=.a7d5e5c9a4244ce6978fba5d331885820b832e5520afd3c9b45db02f0ba4163b.incomplete'
+Downloading 'data/chunk-000/file-000.parquet' to 'datasets/YoyoWu/cup_stacking_v3/.cache/huggingface/download/data/chunk-000/Rk5xtNxR079Ysk7EiCU6jR-aXfw=.b0a803d35ebcc339b6ae83aa1fb41c1405665e55d83a257ccd628524c9ca0e8d.incomplete'
+Downloading 'meta/episodes/chunk-000/file-000.parquet' to 'datasets/YoyoWu/cup_stacking_v3/.cache/huggingface/download/meta/episodes/chunk-000/Rk5xtNxR079Ysk7EiCU6jR-aXfw=.901c7a502dfe7f1847498613b05cdd4fd96431039292802162af761ecc94029f.incomplete'
+Downloading 'meta/info.json' to 'datasets/YoyoWu/cup_stacking_v3/.cache/huggingface/download/meta/c-Q9HGFI0JpMTOZ5pylhXwaYu2U=.e060e9a3eef2035cf715bd88baf871d47c70cc40.incomplete'
+Downloading 'meta/stats.json' to 'datasets/YoyoWu/cup_stacking_v3/.cache/huggingface/download/meta/b96sC8rCl6ISzlk4iRUGFDDYzCg=.22a2b13452d7b4f919ab64792311fe5c7c53646f.incomplete'
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v3/meta/info.json
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v3/meta/stats.json
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v3/meta/tasks.parquet
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v3/meta/episodes/chunk-000/file-000.parquet
+Download complete. Moving file to datasets/YoyoWu/cup_stacking_v3/data/chunk-000/file-000.parquet
+Fetching 5 files:  20%|██        | 1/5 [00:04<00:16,  4.06s/it]Fetching 5 files: 100%|██████████| 5/5 [00:04<00:00,  1.23it/s]
+/home/glows/physical-ai26-course-project/datasets/YoyoWu/cup_stacking_v3

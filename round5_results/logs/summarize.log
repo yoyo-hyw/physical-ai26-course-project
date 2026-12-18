@@ -1,0 +1,33 @@
+eval_sha256 values: ['5e9afa822474f600885af7c8a79fa6d0b5988bf34450e8aca6e582d06f6b83cf']
+start factors identical across models for each seed: True
+
+Successes per seed (out of n episodes) and pooled
+model           seed 1    seed 2    seed 3   seed 42     pooled     rate   95% CI           mean+-sd over seeds
+v3_160k          44/50     43/50     44/50     41/50   172/200    86.0%   [80.5%, 90.1%]   86.0% +- 2.8%
+v4b_160k         41/50     41/50     38/50     41/50   161/200    80.5%   [74.5%, 85.4%]   80.5% +- 3.0%
+v3_160k_h4       43/50     40/50     38/50     41/50   162/200    81.0%   [75.0%, 85.8%]   81.0% +- 4.2%
+v3_100k          35/50     38/50     40/50     36/50   149/200    74.5%   [68.0%, 80.0%]   74.5% +- 4.4%
+v4b_100k         40/50     38/50     37/50     37/50   152/200    76.0%   [69.6%, 81.4%]   76.0% +- 2.8%
+v2_100k          39/50     31/50     31/50     35/50   136/200    68.0%   [61.2%, 74.1%]   68.0% +- 7.7%
+v2_160k          37/50     30/50     30/50     28/50   125/200    62.5%   [55.6%, 68.9%]   62.5% +- 7.9%
+
+Data x training steps (pooled over seeds)
+data                                          100k                  160k      100k -> 160k
+v2 (105 ep)                          136/200 68.0%         125/200 62.5%      -5.5 pt
+v3 (282 ep)                          149/200 74.5%         172/200 86.0%      +11.5 pt
+V4B (v3 data, resampled)             152/200 76.0%         161/200 80.5%      +4.5 pt
+
+Paired comparisons over the seeds both models ran (A vs B)
+  A only = episodes A solved and B did not; exact McNemar p on those discordant episodes
+  'seeds A ahead' = in how many seeds A had more successes than B
+      v3_160k vs v2_160k   seeds 4: 172 vs 125 successes, A only 63, B only 16, p = 0.000, seeds A ahead 4/4
+      v3_100k vs v2_100k   seeds 4: 149 vs 136 successes, A only 53, B only 40, p = 0.213, seeds A ahead 3/4
+      v3_160k vs v3_100k   seeds 4: 172 vs 149 successes, A only 39, B only 16, p = 0.003, seeds A ahead 4/4
+      v2_160k vs v2_100k   seeds 4: 125 vs 136 successes, A only 20, B only 31, p = 0.161, seeds A ahead 0/4
+     v4b_160k vs v3_160k   seeds 4: 161 vs 172 successes, A only 20, B only 31, p = 0.161, seeds A ahead 0/4
+     v4b_100k vs v3_100k   seeds 4: 152 vs 149 successes, A only 31, B only 28, p = 0.795, seeds A ahead 2/4
+     v4b_160k vs v4b_100k  seeds 4: 161 vs 152 successes, A only 33, B only 24, p = 0.289, seeds A ahead 4/4
+   v3_160k_h4 vs v3_160k   seeds 4: 162 vs 172 successes, A only 21, B only 31, p = 0.212, seeds A ahead 0/4
+
+BEST: v3_160k  172/200 (86.0%), checkpoint checkpoints/r5/v3_160k, horizon checkpoint default
+  95% intervals overlap with: v4b_160k, v3_160k_h4, v4b_100k (not a significant difference)

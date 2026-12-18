@@ -1,0 +1,12 @@
+Uninstalled 2 packages in 9ms
+Installed 2 packages in 4ms
+Wrote stores/cup_stacking_v1/dataset.ttl: 70 episode(s), objects blue_cup, pink_cup
+Next: verify --store stores/cup_stacking_v1 --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)
+Uninstalled 2 packages in 1ms
+Installed 2 packages in 2ms
+Wrote stores/cup_stacking_v2/dataset.ttl: 105 episode(s), objects blue_cup, pink_cup
+Next: verify --store stores/cup_stacking_v2 --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)
+Uninstalled 2 packages in 1ms
+Installed 2 packages in 2ms
+Wrote stores/cup_stacking_v3/dataset.ttl: 282 episode(s), objects blue_cup, pink_cup
+Next: verify --store stores/cup_stacking_v3 --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)

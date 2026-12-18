@@ -1,0 +1,54 @@
+2026-12-18T03:02:29Z SETUP start
+2026-12-18T03:05:27Z SETUP FAILED: dataset v1 has 70 episodes, expected 50
+2026-12-18T03:06:04Z SETUP start
+2026-12-18T03:06:20Z SETUP DONE head=1b45b2c
+2026-12-18T03:06:20Z ROLL_v3_160k_s1 start (try 1) ckpt=checkpoints/r5/v3_160k 
+2026-12-18T03:35:50Z ROLL_v3_160k_s1 DONE rc=0 success=44/50 min=29 log=outputs/rollout/20261218-030701.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 44/50 in distribution vs 0/0 outside 
+2026-12-18T03:35:50Z ROLL_v4b_160k_s1 start (try 1) ckpt=checkpoints/r5/v4b 
+2026-12-18T04:06:18Z ROLL_v4b_160k_s1 DONE rc=0 success=41/50 min=30 log=outputs/rollout/20261218-033613.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 41/50 in distribution vs 0/0 outside 
+2026-12-18T04:06:18Z ROLL_v3_100k_s1 start (try 1) ckpt=checkpoints/r5/v3_100k 
+2026-12-18T04:39:34Z ROLL_v3_100k_s1 DONE rc=0 success=35/50 min=33 log=outputs/rollout/20261218-040645.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 35/50 in distribution vs 0/0 outside 
+2026-12-18T04:39:34Z ROLL_v4b_100k_s1 start (try 1) ckpt=checkpoints/r5/v4b/checkpoint-100000 
+2026-12-18T05:12:43Z ROLL_v4b_100k_s1 DONE rc=0 success=40/50 min=33 log=outputs/rollout/20261218-043959.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 40/50 in distribution vs 0/0 outside 
+2026-12-18T05:12:43Z ROLL_v2_100k_s1 start (try 1) ckpt=checkpoints/r5/v2_100k 
+2026-12-18T05:43:13Z ROLL_v2_100k_s1 DONE rc=0 success=39/50 min=30 log=outputs/rollout/20261218-051309.jsonl | In distribution (covered on every axis: object_pose): 44/50 runs (88%)  success 37/44 in distribution vs 2/6 outside 
+2026-12-18T05:43:13Z ROLL_v2_160k_s1 start (try 1) ckpt=checkpoints/r5/v2_160k 
+2026-12-18T06:19:04Z ROLL_v2_160k_s1 DONE rc=0 success=37/50 min=35 log=outputs/rollout/20261218-054341.jsonl | In distribution (covered on every axis: object_pose): 44/50 runs (88%)  success 36/44 in distribution vs 1/6 outside 
+2026-12-18T06:19:04Z ROLL_v3_160k_s2 start (try 1) ckpt=checkpoints/r5/v3_160k 
+2026-12-18T07:01:02Z ROLL_v3_160k_s2 DONE rc=0 success=43/50 min=41 log=outputs/rollout/20261218-061950.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 43/50 in distribution vs 0/0 outside 
+2026-12-18T07:01:02Z ROLL_v4b_160k_s2 start (try 1) ckpt=checkpoints/r5/v4b 
+2026-12-18T07:39:48Z ROLL_v4b_160k_s2 DONE rc=0 success=41/50 min=38 log=outputs/rollout/20261218-070131.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 41/50 in distribution vs 0/0 outside 
+2026-12-18T07:39:48Z ROLL_v3_100k_s2 start (try 1) ckpt=checkpoints/r5/v3_100k 
+2026-12-18T08:20:06Z ROLL_v3_100k_s2 DONE rc=0 success=38/50 min=40 log=outputs/rollout/20261218-074009.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 38/50 in distribution vs 0/0 outside 
+2026-12-18T08:20:06Z ROLL_v4b_100k_s2 start (try 1) ckpt=checkpoints/r5/v4b/checkpoint-100000 
+2026-12-18T08:58:53Z ROLL_v4b_100k_s2 DONE rc=0 success=38/50 min=38 log=outputs/rollout/20261218-082043.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 38/50 in distribution vs 0/0 outside 
+2026-12-18T08:58:53Z ROLL_v2_100k_s2 start (try 1) ckpt=checkpoints/r5/v2_100k 
+2026-12-18T09:42:56Z ROLL_v2_100k_s2 DONE rc=0 success=31/50 min=44 log=outputs/rollout/20261218-085914.jsonl | In distribution (covered on every axis: object_pose): 40/50 runs (80%)  success 29/40 in distribution vs 2/10 outside 
+2026-12-18T09:42:56Z ROLL_v2_160k_s2 start (try 1) ckpt=checkpoints/r5/v2_160k 
+2026-12-18T10:33:53Z ROLL_v2_160k_s2 DONE rc=0 success=30/50 min=50 log=outputs/rollout/20261218-094324.jsonl | In distribution (covered on every axis: object_pose): 40/50 runs (80%)  success 27/40 in distribution vs 3/10 outside 
+2026-12-18T10:33:53Z ROLL_v3_160k_s3 start (try 1) ckpt=checkpoints/r5/v3_160k 
+2026-12-18T11:11:49Z ROLL_v3_160k_s3 DONE rc=0 success=44/50 min=37 log=outputs/rollout/20261218-103437.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 44/50 in distribution vs 0/0 outside 
+2026-12-18T11:11:49Z ROLL_v4b_160k_s3 start (try 1) ckpt=checkpoints/r5/v4b 
+2026-12-18T11:49:42Z ROLL_v4b_160k_s3 DONE rc=0 success=38/50 min=37 log=outputs/rollout/20261218-111228.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 38/50 in distribution vs 0/0 outside 
+2026-12-18T11:49:42Z ROLL_v3_100k_s3 start (try 1) ckpt=checkpoints/r5/v3_100k 
+2026-12-18T12:26:45Z ROLL_v3_100k_s3 DONE rc=0 success=40/50 min=37 log=outputs/rollout/20261218-115015.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 40/50 in distribution vs 0/0 outside 
+2026-12-18T12:26:45Z ROLL_v4b_100k_s3 start (try 1) ckpt=checkpoints/r5/v4b/checkpoint-100000 
+2026-12-18T13:13:28Z ROLL_v4b_100k_s3 DONE rc=0 success=37/50 min=46 log=outputs/rollout/20261218-122720.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 37/50 in distribution vs 0/0 outside 
+2026-12-18T13:13:28Z ROLL_v2_100k_s3 start (try 1) ckpt=checkpoints/r5/v2_100k 
+2026-12-18T14:10:00Z ROLL_v2_100k_s3 DONE rc=0 success=31/50 min=56 log=outputs/rollout/20261218-131349.jsonl | In distribution (covered on every axis: object_pose): 42/50 runs (84%)  success 30/42 in distribution vs 1/8 outside 
+2026-12-18T14:10:00Z ROLL_v2_160k_s3 start (try 1) ckpt=checkpoints/r5/v2_160k 
+2026-12-18T15:03:51Z ROLL_v2_160k_s3 DONE rc=0 success=30/50 min=53 log=outputs/rollout/20261218-141051.jsonl | In distribution (covered on every axis: object_pose): 42/50 runs (84%)  success 30/42 in distribution vs 0/8 outside 
+2026-12-18T15:03:51Z ROLL_v3_160k_h4_s42 start (try 1) ckpt=checkpoints/r5/v3_160k --policy_action_horizon=4
+2026-12-18T16:19:00Z ROLL_v3_160k_h4_s42 DONE rc=0 success=41/50 min=75 log=outputs/rollout/20261218-150417.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 41/50 in distribution vs 0/0 outside 
+2026-12-18T16:19:00Z ROLL_v3_160k_h4_s1 start (try 1) ckpt=checkpoints/r5/v3_160k --policy_action_horizon=4
+2026-12-18T17:38:47Z ROLL_v3_160k_h4_s1 DONE rc=0 success=43/50 min=79 log=outputs/rollout/20261218-161922.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 43/50 in distribution vs 0/0 outside 
+2026-12-18T17:38:47Z ROLL_v3_160k_h4_s2 start (try 1) ckpt=checkpoints/r5/v3_160k --policy_action_horizon=4
+2026-12-18T18:53:00Z ROLL_v3_160k_h4_s2 DONE rc=0 success=40/50 min=74 log=outputs/rollout/20261218-173908.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 40/50 in distribution vs 0/0 outside 
+2026-12-18T18:53:00Z ROLL_v3_160k_h4_s3 start (try 1) ckpt=checkpoints/r5/v3_160k --policy_action_horizon=4
+2026-12-18T19:56:31Z ROLL_v3_160k_h4_s3 DONE rc=0 success=38/50 min=63 log=outputs/rollout/20261218-185335.jsonl | In distribution (covered on every axis: object_pose): 50/50 runs (100%)  success 38/50 in distribution vs 0/0 outside 
+2026-12-18T19:57:20Z OLD42 DONE
+2026-12-18T19:57:20Z SUMMARY DONE best=v3_160k (BEST: v3_160k  172/200 (86.0%), checkpoint checkpoints/r5/v3_160k, horizon checkpoint default)
+2026-12-18T19:57:20Z SHOTS start v3_160k checkpoints/r5/v3_160k 
+2026-12-18T20:04:28Z SHOTS DONE rc=0 10/12 succeeded, 1808 files
+2026-12-18T20:05:23Z VERIFY DONE
+2026-12-18T20:05:25Z ALL DONE (64M in ~/round5_out.tgz)

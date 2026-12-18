@@ -1,0 +1,81 @@
+Uninstalled 2 packages in 1ms
+Installed 2 packages in 2ms
+Store   : stores/cup_stacking_v1
+Spec    : object_pose
+Rollout : v1_60k_s42  (eval/cup_stacking_eval.py, seed 42)
+Runs    : 50 finished, 0 succeeded
+
+[blue_cup] your area x=8.800..9.000 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 3 episodes each
+  covered: 4/9 sampled cells, 18/50 runs (36%)
+  success: 0/18 covered vs 0/32 not covered
+
+[pink_cup] your area x=9.000..9.200 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 3 episodes each
+  covered: 1/9 sampled cells, 4/50 runs (8%)
+  success: 0/4 covered vs 0/46 not covered
+
+In distribution (covered on every axis: object_pose): 2/50 runs (4%)
+  success 0/2 in distribution vs 0/48 outside
+
+Record more episodes here (39 more at least; cells with failed rollout runs first):
+  pink_cup cell (i=1, j=0) x=[9.067, 9.133] y=[6.380, 6.447] centre (9.100, 6.413): has 0, needs 3 more; 12 rollout run(s) started here, 12 failed
+  blue_cup cell (i=0, j=0) x=[8.800, 8.867] y=[6.380, 6.447] centre (8.833, 6.413): has 0, needs 3 more; 8 rollout run(s) started here, 8 failed
+  blue_cup cell (i=1, j=0) x=[8.867, 8.933] y=[6.380, 6.447] centre (8.900, 6.413): has 0, needs 3 more; 8 rollout run(s) started here, 8 failed
+  blue_cup cell (i=0, j=2) x=[8.800, 8.867] y=[6.513, 6.580] centre (8.833, 6.547): has 0, needs 3 more; 7 rollout run(s) started here, 7 failed
+  pink_cup cell (i=0, j=1) x=[9.000, 9.067] y=[6.447, 6.513] centre (9.033, 6.480): has 0, needs 3 more; 7 rollout run(s) started here, 7 failed
+  pink_cup cell (i=0, j=2) x=[9.000, 9.067] y=[6.513, 6.580] centre (9.033, 6.547): has 0, needs 3 more; 7 rollout run(s) started here, 7 failed
+  blue_cup cell (i=2, j=0) x=[8.933, 9.000] y=[6.380, 6.447] centre (8.967, 6.413): has 0, needs 3 more; 5 rollout run(s) started here, 5 failed
+  pink_cup cell (i=1, j=2) x=[9.067, 9.133] y=[6.513, 6.580] centre (9.100, 6.547): has 0, needs 3 more; 5 rollout run(s) started here, 5 failed
+  pink_cup cell (i=2, j=2) x=[9.133, 9.200] y=[6.513, 6.580] centre (9.167, 6.547): has 0, needs 3 more; 5 rollout run(s) started here, 5 failed
+  blue_cup cell (i=0, j=1) x=[8.800, 8.867] y=[6.447, 6.513] centre (8.833, 6.480): has 0, needs 3 more; 4 rollout run(s) started here, 4 failed
+  pink_cup cell (i=2, j=1) x=[9.133, 9.200] y=[6.447, 6.513] centre (9.167, 6.480): has 0, needs 3 more; 4 rollout run(s) started here, 4 failed
+  pink_cup cell (i=0, j=0) x=[9.000, 9.067] y=[6.380, 6.447] centre (9.033, 6.413): has 0, needs 3 more; 3 rollout run(s) started here, 3 failed
+  pink_cup cell (i=2, j=0) x=[9.133, 9.200] y=[6.380, 6.447] centre (9.167, 6.413): has 0, needs 3 more; 3 rollout run(s) started here, 3 failed
+
+WARNING   'blue_cup': 5 of 9 sampled cell(s) are not covered by the dataset (32 run(s), 32 failed)  [blue_cup/cell/(0, 0), blue_cup/cell/(1, 0), blue_cup/cell/(2, 0) (+2 more)]
+WARNING   'pink_cup': 8 of 9 sampled cell(s) are not covered by the dataset (46 run(s), 46 failed)  [pink_cup/cell/(0, 0), pink_cup/cell/(1, 0), pink_cup/cell/(2, 0) (+5 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+Store   : stores/cup_stacking_v1
+Spec    : image_augmentation
+Rollout : v1_60k_s42  (eval/cup_stacking_eval.py, seed 42)
+Runs    : 50 finished, 0 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 3 episodes each
+  covered: 10/50 runs (20%)
+  success: 0/10 covered vs 0/40 not covered
+
+In distribution (covered on every axis: image_augmentation): 10/50 runs (20%)
+  success 0/10 in distribution vs 0/40 outside
+
+Lighting: where to record more episodes:
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 3000..4166.67 K (has 0, needs 3; 12 run(s), 12 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 3000..4166.67 K (has 0, needs 3; 6 run(s), 6 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 4166.67..5333.33 K (has 0, needs 3; 6 run(s), 6 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 3000..4166.67 K (has 0, needs 3; 5 run(s), 5 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 4166.67..5333.33 K (has 0, needs 3; 5 run(s), 5 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 5333.33..6500 K (has 0, needs 3; 4 run(s), 4 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 5333.33..6500 K (has 0, needs 3; 2 run(s), 2 failed)
+
+WARNING   'rect_light': 40 run(s) started with lighting the dataset does not cover (40 failed)  [rect_light/cell/(1, 0), rect_light/cell/(0, 1), rect_light/cell/(0, 0) (+4 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : v1_60k_s42
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 0/50 runs (0%)
+  success 0/0 in distribution vs 0/50 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/cup_stacking_v1/findings/
+Figures written to stores/cup_stacking_v1/figures/compare/ (3):
+  stores/cup_stacking_v1/figures/compare/object_pose__v1_60k_s42__blue_cup.png
+  stores/cup_stacking_v1/figures/compare/object_pose__v1_60k_s42__pink_cup.png
+  stores/cup_stacking_v1/figures/compare/image_augmentation__v1_60k_s42__rect_light.png
